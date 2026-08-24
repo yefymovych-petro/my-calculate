@@ -1,4 +1,5 @@
 const displayElement = document.getElementById('display');
+
 let currentInput = '0';
 let previousInput = '';
 let operator = null;
@@ -61,6 +62,6 @@ function calculate() {
     currentInput = String(result);
     operator = null;
     shouldResetDisplay = true;
-    updateDisplay(;)
+    updateDisplay();
 }
 
