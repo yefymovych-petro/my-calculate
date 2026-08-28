@@ -7,7 +7,7 @@ let shouldResetDisplay = false;
 
 function updateDisplay() {
     if (displayElement) {
-        displayElement.textContent = currentInput;
+        displayElement.value = currentInput;
     }
 }
 
